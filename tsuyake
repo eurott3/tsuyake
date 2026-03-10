@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>暗証番号ページ</title>
+</head>
+
+<body>
+
+<h3>暗証番号を入力してください</h3>
+
+<input type="password" id="pass">
+<button onclick="jump()">送信</button>
+
+<script>
+
+function jump(){
+
+var url={
+"1111":"https://example.com/page1",
+"2222":"https://example.com/page2",
+"3333":"https://example.com/page3",
+"4444":"https://example.com/page4"
+};
+
+var p=document.getElementById("pass").value;
+
+if(url[p]){
+location.href=url[p];
+}
+else{
+alert("暗証番号が違います");
+}
+
+}
+
+</script>
+
+</body>
+</html>
